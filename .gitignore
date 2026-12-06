@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.h5
+*.mgz
+*.xfm
+*.npy
+*.pkl
+*.pt
+*.nii*
+license.txt
+/runs/
